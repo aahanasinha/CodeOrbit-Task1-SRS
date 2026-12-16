@@ -14,7 +14,7 @@ This repository contains the proposed Software Requirements Specification for a 
 The proposed application uses C++17, a command-line interface and local file storage. This task is documentation-only; no compilation or installation is required. Open the PDF or Markdown file to review the specification.
 
 ## Repository link
-Replace this line with the actual GitHub repository URL after creating the repository.
+https://github.com/aahanasinha/CodeOrbit-Task1-SRS.git
 
 ## Status
 Proposed requirements, not an implementation or executed test report. Review against Task 3 before submission. Use fictional student data in public demonstrations.
